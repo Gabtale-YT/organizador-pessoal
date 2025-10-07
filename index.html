@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Organizador de Informações Pessoais</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- Defer garante que o JS só será carregado depois do HTML -->
+    <script src="script.js" defer></script>
+  </head>
+  <body id="fundo">
+    <!-- Título do site -->
+    <div class="titulo">
+      <h1>Olá! Este site organiza suas informações pessoais.</h1>
+    </div>
+
+    <!-- Bloco de perguntas -->
+    <div class="BlocoDePerguntas">
+      <p>Qual o seu nome?</p>
+      <input type="text" placeholder="nome" id="nome" />
+      <button id="submit">Enviar</button>
+
+      <p>Qual a sua idade?</p>
+      <input type="text" placeholder="idade" id="idade" />
+      <button id="submit2">Enviar</button>
+
+      <p>Quais as suas comidas favoritas? (uma de cada vez)</p>
+      <input type="text" placeholder="comida favorita" id="comida" />
+      <button id="submit3">Enviar</button>
+    </div>
+
+    <!-- Bloco de informações armazenadas -->
+    <div class="info">
+      <p>Isso é tudo o que temos sobre você:</p>
+      <p id="nomelocal">Nome:</p>
+      <p id="idadelocal">Idade:</p>
+      <p>Comidas favoritas:</p>
+      <ul id="lista-comidas"></ul>
+    </div>
+  </body>
+</html>

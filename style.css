@@ -1,0 +1,130 @@
+/* Reset básico */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #a1c4fd, #c2e9fb);
+  padding: 20px;
+  color: #333;
+  transition: background 0.5s ease;
+}
+
+/* Título */
+.titulo {
+  margin-bottom: 20px;
+  padding: 20px 40px;
+  background-color: rgba(36, 35, 35, 0.85);
+  color: aliceblue;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.titulo:hover {
+  transform: scale(1.03);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Bloco de perguntas */
+.BlocoDePerguntas {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 20px 30px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #68a1d0, #48e3e3);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  max-width: 450px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.BlocoDePerguntas:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.25);
+}
+
+/* Inputs */
+input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 1rem;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input:focus {
+  border-color: #48e3e3;
+  box-shadow: 0 0 8px rgba(72, 227, 227, 0.6);
+}
+
+/* Botões */
+button {
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: none;
+  background-color: #ff4d4d;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  transition: transform 0.2s, box-shadow 0.2s, background-color 0.2s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  background-color: #e63939;
+}
+
+/* Bloco de informações */
+.info {
+  margin-top: 25px;
+  padding: 20px 30px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #f68d8d, #f27272);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  max-width: 450px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.info:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.25);
+}
+
+.info p,
+.info ul {
+  margin-top: 10px;
+}
+
+ul {
+  list-style-type: square;
+  padding-left: 20px;
+}
+
+/* Responsividade */
+@media screen and (max-width: 500px) {
+  .BlocoDePerguntas,
+  .info,
+  .titulo {
+    padding: 15px 20px;
+    width: 90%;
+  }
+
+  button,
+  input {
+    width: 100%;
+  }
+}
